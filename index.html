@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kilangi Jewellery - Pure Gold & Silver Await</title>
+  <meta name="description" content="Kilangi Jewellery is a premium brand specializing in exquisite silver and gold jewellery. Known for its timeless elegance and fine craftsmanship.">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <p>Step into Sparkle – Pure Gold & Silver Await</p>
+    <div class="social-icons">
+      <a href="#" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+      <a href="#" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <a href="/" class="logo">Kilangi</a>
+      
+      <div class="search-bar">
+        <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.35-4.35"></path>
+        </svg>
+        <input type="search" placeholder="Search for Earrings.." id="searchInput" data-testid="input-search">
+      </div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" data-testid="button-mobile-menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <ul class="nav-list">
+        <li><a href="#" class="nav-link active" data-testid="link-all-jewellery">All Jewellery</a></li>
+        <li><a href="#" class="nav-link" data-testid="link-gold">Gold</a></li>
+        <li><a href="#" class="nav-link" data-testid="link-silver">Silver</a></li>
+        <li><a href="#" class="nav-link" data-testid="link-gifting">Gifting</a></li>
+        <li><a href="#" class="nav-link" data-testid="link-about">About Us</a></li>
+        <li><a href="#" class="nav-link" data-testid="link-contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+  <nav class="mobile-nav" id="mobileNav">
+    <button class="close-nav-btn" id="closeNavBtn" aria-label="Close menu" data-testid="button-close-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <ul class="mobile-nav-list">
+      <li><a href="#" data-testid="link-mobile-all-jewellery">All Jewellery</a></li>
+      <li><a href="#" data-testid="link-mobile-gold">Gold</a></li>
+      <li><a href="#" data-testid="link-mobile-silver">Silver</a></li>
+      <li><a href="#" data-testid="link-mobile-gifting">Gifting</a></li>
+      <li><a href="#" data-testid="link-mobile-about">About Us</a></li>
+      <li><a href="#" data-testid="link-mobile-contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="/images/hero.png" alt="Elegant jewelry model">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <h1>Because You Deserve to<br>Feel Timeless.</h1>
+        <p>Each piece is thoughtfully designed to celebrate your individuality — blending modern elegance with lasting craftsmanship.</p>
+        <a href="#bestsellers" class="btn btn-primary" data-testid="button-explore-elegance">Explore the Elegance</a>
+      </div>
+      <div class="scroll-indicator">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-badges">
+      <div class="container">
+        <div class="badges-grid">
+          <div class="badge-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+            <span>Anti - Fade Polish</span>
+          </div>
+          <div class="badge-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+            <span>Timeless Design</span>
+          </div>
+          <div class="badge-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/>
+              <line x1="16" y1="8" x2="2" y2="22"/>
+              <line x1="17.5" y1="15" x2="9" y2="15"/>
+            </svg>
+            <span>Lightweight Comfort</span>
+          </div>
+          <div class="badge-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+            <span>Modern Minimal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers" id="bestsellers">
+      <div class="container">
+        <h2 class="section-title">Explore Our Timeless Bestseller</h2>
+        
+        <div class="category-tabs">
+          <button class="tab-btn active" data-category="all" data-testid="tab-rings">Rings</button>
+          <button class="tab-btn" data-category="earrings" data-testid="tab-earrings">Earrings</button>
+          <button class="tab-btn" data-category="pendants" data-testid="tab-pendants">Pendants</button>
+          <button class="tab-btn" data-category="bracelets" data-testid="tab-bracelets">Bracelets</button>
+          <button class="tab-btn" data-category="bangles" data-testid="tab-bangles">Bangles</button>
+        </div>
+
+        <div class="bestseller-grid">
+          <div class="product-card" data-testid="card-product-1">
+            <div class="product-image">
+              <img src="/images/bracelet.png" alt="Twisted Petal Gold Bracelet">
+              <button class="wishlist-btn" aria-label="Add to wishlist" data-testid="button-wishlist-1">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <h3>Twisted Petal Gold Bracelet</h3>
+              <div class="price">
+                <span class="current-price">₹79,904</span>
+                <span class="original-price">₹99,904</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="product-card featured" data-testid="card-product-2">
+            <div class="product-image">
+              <img src="/images/pendant.png" alt="Twisted Petal Gold Bracelet">
+              <button class="wishlist-btn" aria-label="Add to wishlist" data-testid="button-wishlist-2">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <h3>Twisted Petal Gold Bracelet</h3>
+              <div class="price">
+                <span class="current-price">₹79,904</span>
+                <span class="original-price">₹99,904</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="product-card" data-testid="card-product-3">
+            <div class="product-image">
+              <img src="/images/earrings.png" alt="Twisted Petal Gold Bracelet">
+              <button class="wishlist-btn" aria-label="Add to wishlist" data-testid="button-wishlist-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-info">
+              <h3>Twisted Petal Gold Bracelet</h3>
+              <div class="price">
+                <span class="current-price">₹79,904</span>
+                <span class="original-price">₹99,904</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <a href="#" class="btn btn-outline" data-testid="button-shop-bestsellers">Shop Bestsellers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section class="recently-viewed">
+      <div class="container">
+        <h2 class="section-title">Recently Viewed</h2>
+        
+        <div class="carousel-container">
+          <button class="carousel-btn prev" id="recentPrev" aria-label="Previous" data-testid="button-carousel-prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          
+          <div class="carousel-track" id="recentCarousel">
+            <div class="product-card small" data-testid="card-recent-1">
+              <div class="product-image">
+                <img src="/images/bracelet.png" alt="Twisted Petal Gold Bracelet">
+              </div>
+              <div class="product-info">
+                <h3>Twisted Petal Gold Bracelet</h3>
+                <div class="price">
+                  <span class="current-price">₹79,904</span>
+                  <span class="original-price">₹99,904</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="product-card small" data-testid="card-recent-2">
+              <div class="product-image">
+                <img src="/images/ring.png" alt="Twisted Petal Gold Bracelet">
+              </div>
+              <div class="product-info">
+                <h3>Twisted Petal Gold Bracelet</h3>
+                <div class="price">
+                  <span class="current-price">₹79,904</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="product-card small" data-testid="card-recent-3">
+              <div class="product-image">
+                <img src="/images/earrings.png" alt="Twisted Petal Gold Bracelet">
+              </div>
+              <div class="product-info">
+                <h3>Twisted Petal Gold Bracelet</h3>
+                <div class="price">
+                  <span class="current-price">₹79,904</span>
+                  <span class="original-price">₹99,904</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="product-card small" data-testid="card-recent-4">
+              <div class="product-image">
+                <img src="/images/pendant.png" alt="Twisted Petal Gold Bracelet">
+              </div>
+              <div class="product-info">
+                <h3>Twisted Petal Gold Bracelet</h3>
+                <div class="price">
+                  <span class="current-price">₹79,904</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <button class="carousel-btn next" id="recentNext" aria-label="Next" data-testid="button-carousel-next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personalised Gifting -->
+    <section class="personalised-gifting">
+      <div class="container">
+        <div class="gifting-header">
+          <h2 class="section-title">Make it extra special with personalised<br>gift notes</h2>
+        </div>
+        
+        <div class="shop-by-price">
+          <a href="#" class="price-card" data-testid="link-under-10000">
+            <span>Shop Under ₹10,000</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#" class="price-card" data-testid="link-under-20000">
+            <span>Shop Under ₹20,000</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#" class="price-card" data-testid="link-under-30000">
+            <span>Shop Under ₹30,000</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#" class="price-card" data-testid="link-gift-cards">
+            <span>E-Gift Cards</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Winter Collection & Lab Grown -->
+    <section class="dual-promo">
+      <div class="container">
+        <div class="promo-grid">
+          <div class="promo-card winter">
+            <div class="promo-content">
+              <span class="promo-label">Winter</span>
+              <h3>Love Has<br>Arrived..</h3>
+              <a href="#" class="btn btn-light" data-testid="button-new-arrivals">Explore New Arrivals</a>
+            </div>
+          </div>
+          <div class="promo-card lab-grown">
+            <div class="promo-content">
+              <span class="promo-label">Introducing Lab Grown</span>
+              <h3>Silver<br>and Gold</h3>
+              <a href="#" class="btn btn-light" data-testid="button-lab-grown">Shop Gold and Silver</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Collection -->
+    <section class="explore-collection">
+      <div class="container">
+        <h2 class="section-title">Explore Our Collection</h2>
+        
+        <div class="collection-grid">
+          <a href="#" class="collection-item" data-testid="link-collection-rings">
+            <div class="collection-image">
+              <img src="/images/ring.png" alt="Rings">
+            </div>
+            <span>Rings</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-earrings">
+            <div class="collection-image">
+              <img src="/images/earrings.png" alt="Earrings">
+            </div>
+            <span>Earrings</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-pendants">
+            <div class="collection-image">
+              <img src="/images/pendant.png" alt="Pendants">
+            </div>
+            <span>Pendants</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-bracelets">
+            <div class="collection-image">
+              <img src="/images/bracelet.png" alt="Bracelets">
+            </div>
+            <span>Bracelets</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-necklace">
+            <div class="collection-image">
+              <img src="/images/pendant.png" alt="Necklace">
+            </div>
+            <span>Necklace</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-bangles">
+            <div class="collection-image">
+              <img src="/images/bangles.png" alt="Bangles">
+            </div>
+            <span>Bangles</span>
+          </a>
+          <a href="#" class="collection-item" data-testid="link-collection-accessories">
+            <div class="collection-image">
+              <img src="/images/ring.png" alt="Accessories">
+            </div>
+            <span>Accessories</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift Categories -->
+    <section class="gift-categories">
+      <div class="container">
+        <h2 class="section-title">Gifts That Celebrate Every Moment</h2>
+        <p class="section-subtitle">Varius velit platea quis pellentesque mi et imperdiet. dolor sit amet consectetur.</p>
+        
+        <div class="gift-grid">
+          <div class="gift-card" data-testid="card-gift-birthday">
+            <div class="gift-image">
+              <img src="/images/birthday.png" alt="Birthday gifts">
+            </div>
+            <div class="gift-info">
+              <h3>Birthday</h3>
+              <p>Celebrate their special day with a timeless piece that shines as bright as they do.</p>
+              <a href="#" class="btn btn-outline-dark" data-testid="button-birthday-gifts">Shop Birthday Gifts</a>
+            </div>
+          </div>
+          
+          <div class="gift-card" data-testid="card-gift-anniversary">
+            <div class="gift-image">
+              <img src="/images/anniversary.png" alt="Anniversary gifts">
+            </div>
+            <div class="gift-info">
+              <h3>Anniversary</h3>
+              <p>Mark your love story with jewellery that symbolizes everlasting connection and devotion.</p>
+              <a href="#" class="btn btn-outline-dark" data-testid="button-anniversary-gifts">Shop Anniversary Gifts</a>
+            </div>
+          </div>
+          
+          <div class="gift-card" data-testid="card-gift-engagement">
+            <div class="gift-image">
+              <img src="/images/engagement.png" alt="Engagement gifts">
+            </div>
+            <div class="gift-info">
+              <h3>Engagement</h3>
+              <p>Begin forever with a piece that captures the promise of your beautiful journey ahead.</p>
+              <a href="#" class="btn btn-outline-dark" data-testid="button-engagement-gifts">Shop Engagement Gifts</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <a href="#" class="btn btn-outline" data-testid="button-more-collections">Explore More Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Ethos -->
+    <section class="ethos">
+      <div class="container">
+        <div class="ethos-grid">
+          <div class="ethos-image">
+            <img src="/images/craftsmanship.png" alt="Jewelry craftsmanship">
+          </div>
+          <div class="ethos-content">
+            <span class="ethos-label">OUR ETHOS</span>
+            <h2>Every Shape.<br>Every Sparkle.</h2>
+            <p>Every piece we create is a blend of artistry and awareness handcrafted with precision, guided by purpose.</p>
+            <p>From ethically sourced materials to sustainable processes, we believe true beauty shines brightest when it's made responsibly.</p>
+            <a href="#" class="btn btn-primary" data-testid="button-know-more">Know More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lab Grown Features -->
+    <section class="lab-features">
+      <div class="container">
+        <div class="lab-grid">
+          <div class="lab-content">
+            <h2>Not Just A Trend. It's<br>The Future.</h2>
+            <p>Our lab-grown gold and silver jewellery is crafted with the same brilliance and purity as mined metals without the compromise.</p>
+            
+            <div class="features-grid">
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+                <span>925 Sterling Silver</span>
+              </div>
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>Certified Diamonds</span>
+              </div>
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                  <path d="M2 12h20"/>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <span>Ethical Sourcing</span>
+              </div>
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                  <polyline points="9,22 9,12 15,12 15,22"/>
+                </svg>
+                <span>Free 15 Days<br>Return & Exchange</span>
+              </div>
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+                  <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+                </svg>
+                <span>Customisable<br>Designs</span>
+              </div>
+              <div class="feature-item">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="m9 12 2 2 4-4"/>
+                </svg>
+                <span>BIS Hallmark</span>
+              </div>
+            </div>
+          </div>
+          <div class="lab-image">
+            <img src="/images/bracelet.png" alt="Lab grown jewelry">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">Voice of Our Happy Customer</h2>
+        <p class="section-subtitle">Every piece we create carries a story but nothing shines brighter than the words of those who wear them.</p>
+        
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-testid="card-testimonial-1">
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h4>"So pretty!"</h4>
+            <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+            <span class="author">~ Harshad Mehta</span>
+          </div>
+          
+          <div class="testimonial-card" data-testid="card-testimonial-2">
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h4>"So pretty!"</h4>
+            <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+            <span class="author">~ Harshad Mehta</span>
+          </div>
+          
+          <div class="testimonial-card" data-testid="card-testimonial-3">
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h4>"So pretty!"</h4>
+            <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+            <span class="author">~ Harshad Mehta</span>
+          </div>
+          
+          <div class="testimonial-card" data-testid="card-testimonial-4">
+            <div class="stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h4>"So pretty!"</h4>
+            <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+            <span class="author">~ Harshad Mehta</span>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <a href="#" class="btn btn-outline" data-testid="button-read-reviews">Read More Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-value">aliquam nunc</span>
+            <span class="stat-label">pellentesque urna.</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Vestibulum ante ipsum</span>
+            <span class="stat-label">primis in faucibus.</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Cras sollicitudin</span>
+            <span class="stat-label">lacinia felis.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo">Kilangi</a>
+          <p>Kilangi Jewellery is a premium brand specializing in exquisite silver and gold jewellery.</p>
+          <p>Known for its timeless elegance and fine craftsmanship, Kilangi offers a curated collection of traditional and contemporary designs perfect for every occasion.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Our Collection</h4>
+          <ul>
+            <li><a href="#">Rings</a></li>
+            <li><a href="#">Earrings</a></li>
+            <li><a href="#">Pendants</a></li>
+            <li><a href="#">Bracelets</a></li>
+            <li><a href="#">Necklaces</a></li>
+            <li><a href="#">Bangles</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">All Jewellery</a></li>
+            <li><a href="#">Gold</a></li>
+            <li><a href="#">Silver</a></li>
+            <li><a href="#">Gifting</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Terms & Condition</a></li>
+            <li><a href="#">FAQ's Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 / Kilangi</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
